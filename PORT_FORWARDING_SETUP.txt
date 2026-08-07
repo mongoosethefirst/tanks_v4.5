@@ -1,0 +1,38 @@
+TANKS V4.3 - INTERNET PLAYER HOSTING
+
+The host runs the game and chooses NEW GAME.
+Other players choose JOIN GAME and enter the host's public IP address.
+
+DEFAULT TCP PORT: 50000
+
+HOST SETUP
+1. Give the host computer a stable local IP in the router, or use a DHCP reservation.
+2. In the router's Port Forwarding settings, forward TCP port 50000 to the host computer's local IP.
+3. Allow TANKS or TCP port 50000 through the host computer's firewall on Private networks.
+4. Find the host's public IPv4 address by searching "what is my IP" in a browser.
+5. Share only that public IP with the players you trust.
+
+JOINING
+Enter either:
+203.0.113.25
+or, if you changed the port:
+203.0.113.25:50000
+
+SAME COMPUTER TEST
+127.0.0.1
+
+SAME WIFI TEST
+Use the host computer's local IPv4 address, usually 192.168.x.x or 10.x.x.x.
+
+IMPORTANT
+- The match only exists while the host's game is running.
+- Some internet providers use CGNAT, which can prevent normal port forwarding. In that case use Playit.gg, Tailscale, or ask the provider for a public IPv4 address.
+- Do not disable the firewall entirely.
+
+
+AUTOMATIC IP DISPLAY
+--------------------
+The host screen now fetches and displays the host computer's public IPv4 address automatically.
+The host shares that public IP with joining players.
+
+This does not automatically configure the router. TCP port 50000 still needs to be forwarded to the displayed local IP, unless the network already allows inbound connections.
